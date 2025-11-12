@@ -1,4 +1,4 @@
- Foi desenvolvido um banco de dados de acordo com a matéria de administração de banco de dados, através do programa MySQL. Segue aqui o modelo conceitual do banco criado  
+ Foi desenvolvido um banco de dados para o site criado, através do programa MySQL. Segue aqui o modelo conceitual do banco criado  
   
 
 [Tabelas de registro de usuário] 
